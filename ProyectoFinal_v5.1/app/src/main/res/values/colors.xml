@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="teal_700">#00796B</color>
+    <color name="teal_200">#80CBC4</color>
+    <color name="accent">#FF6B6B</color>
+    <color name="azulPostman">#2196F3</color>
+    <color name="verdePostman">#4CAF50</color>
+    <color name="rojoPostman">#F44336</color>
+    <color name="amarilloPostman">#FFB300</color>
+    <color name="verde_ok">#4CAF50</color>        <!-- Verde para stock normal -->
+    <color name="amarillo">#FFC107</color>       <!-- Amarillo para stock bajo -->
+    <color name="rojo_alerta">#F44336</color>    <!-- Rojo para stock crítico -->
+    <!-- 🔹 Colores personalizados -->
+    <color name="teal_50">#E0F2F1</color>       <!-- Verde agua muy claro -->
+    <color name="red_50">#FFEBEE</color>        <!-- Rojo muy claro -->
+    <color name="red_600">#E53935</color>       <!-- Rojo fuerte -->
+    <color name="blue_600">#1E88E5</color>      <!-- Azul medio (opcional para botones) -->
+    <color name="gris_oscuro">#9E9E9E</color>
+</resources>

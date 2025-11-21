@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="0dp"
+    android:layout_marginBottom="16dp">
+
+    <!-- SPINNER -->
+    <Spinner
+        android:id="@+id/spItemProducto"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+    <!-- CANTIDAD -->
+    <EditText
+        android:id="@+id/etItemCantidad"
+        android:hint="Cantidad"
+        android:inputType="number"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"/>
+
+    <!-- MOTIVO -->
+    <EditText
+        android:id="@+id/etItemMotivo"
+        android:hint="Motivo (ej: compra, venta)"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"/>
+
+    <!-- RADIO GROUP -->
+    <RadioGroup
+        android:id="@+id/rgItemTipo"
+        android:orientation="horizontal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp">
+
+        <RadioButton
+            android:id="@+id/rbItemEntrada"
+            android:text="Entrada"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <RadioButton
+            android:id="@+id/rbItemSalida"
+            android:text="Salida"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+    </RadioGroup>
+
+</LinearLayout>
